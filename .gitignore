@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+
+# Raw logs & full about:memory dumps (large & may contain private session URLs/titles)
+*.log
+*.json.gz
+results/ultra_repro/

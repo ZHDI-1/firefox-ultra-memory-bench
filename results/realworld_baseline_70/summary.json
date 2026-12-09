@@ -1,0 +1,5409 @@
+{
+  "label": "baseline_realworld_70",
+  "suite": "realworld_large_spa",
+  "binary": "<workspace>/baseline-app/Nightly.app/Contents/MacOS/firefox",
+  "tab_count": 70,
+  "interactive": true,
+  "proxy_mode": "auto",
+  "seed_info": {
+    "seeded": true,
+    "seed_dir": "<redacted-seed-profile>",
+    "copied": [
+      "cookies.sqlite",
+      "cookies.sqlite-wal",
+      "cookies.sqlite-shm",
+      "cert9.db",
+      "key4.db",
+      "permissions.sqlite",
+      "containers.json",
+      "SiteSecurityServiceState.bin",
+      "storage.sqlite",
+      "webappsstore.sqlite",
+      "webappsstore.sqlite-wal",
+      "webappsstore.sqlite-shm",
+      "logins.json",
+      "logins.db",
+      "storage/default(CoW)",
+      "storage/permanent(CoW)"
+    ]
+  },
+  "setpref": {},
+  "stages": {
+    "startup": {
+      "timestamp": 1796773459.966746,
+      "process_count": 7,
+      "total_phys_bytes": 452701080,
+      "total_phys_gib": 0.422,
+      "total_rss_bytes": 1456816128,
+      "total_rss_gib": 1.357,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 317.07,
+          "rss_mb": 580.62
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 15.67,
+          "rss_mb": 53.55
+        },
+        "tab": {
+          "count": 4,
+          "phys_mb": 83.55,
+          "rss_mb": 715.03
+        },
+        "utility": {
+          "count": 1,
+          "phys_mb": 15.44,
+          "rss_mb": 40.12
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 317.07,
+          "rss_mb": 580.62,
+          "max_phys_mb": 317.77
+        },
+        {
+          "pid": 38599,
+          "type": "tab",
+          "phys_mb": 23.0,
+          "rss_mb": 190.17,
+          "max_phys_mb": 23.02
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 20.19,
+          "rss_mb": 174.97,
+          "max_phys_mb": 20.2
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 20.19,
+          "rss_mb": 174.95,
+          "max_phys_mb": 20.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 20.17,
+          "rss_mb": 174.94,
+          "max_phys_mb": 20.19
+        },
+        {
+          "pid": 38600,
+          "type": "rdd",
+          "phys_mb": 15.67,
+          "rss_mb": 53.55,
+          "max_phys_mb": 15.75
+        },
+        {
+          "pid": 38603,
+          "type": "utility",
+          "phys_mb": 15.44,
+          "rss_mb": 40.12,
+          "max_phys_mb": 16.14
+        }
+      ]
+    },
+    "peak_loaded": {
+      "timestamp": 1796773910.805363,
+      "process_count": 134,
+      "total_phys_bytes": 19938741360,
+      "total_phys_gib": 18.569,
+      "total_rss_bytes": 32624885760,
+      "total_rss_gib": 30.384,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2478.31,
+          "rss_mb": 1000.08
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 320.94,
+          "rss_mb": 43.98
+        },
+        "tab": {
+          "count": 130,
+          "phys_mb": 16183.79,
+          "rss_mb": 30000.03
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.03,
+          "rss_mb": 69.42
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2478.31,
+          "rss_mb": 1000.08,
+          "max_phys_mb": 2502.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 791.67,
+          "rss_mb": 499.97,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 460.99,
+          "rss_mb": 278.69,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 442.12,
+          "rss_mb": 345.34,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.17,
+          "rss_mb": 244.33,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 397.26,
+          "rss_mb": 368.17,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 377.62,
+          "rss_mb": 259.33,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 377.18,
+          "rss_mb": 339.23,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 41249,
+          "type": "tab",
+          "phys_mb": 374.88,
+          "rss_mb": 503.47,
+          "max_phys_mb": 491.34
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 374.42,
+          "rss_mb": 430.08,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 368.09,
+          "rss_mb": 374.23,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 41077,
+          "type": "tab",
+          "phys_mb": 364.76,
+          "rss_mb": 298.36,
+          "max_phys_mb": 480.68
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 355.4,
+          "rss_mb": 396.77,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 349.2,
+          "rss_mb": 472.2,
+          "max_phys_mb": 363.44
+        },
+        {
+          "pid": 41248,
+          "type": "tab",
+          "phys_mb": 345.15,
+          "rss_mb": 487.02,
+          "max_phys_mb": 490.18
+        }
+      ],
+      "about_memory": {
+        "reported_processes": 134,
+        "mb": {
+          "explicit_dom_other": 8.63,
+          "explicit_gfx": 220.63,
+          "explicit_images": 422.62,
+          "explicit_js_non_window": 3857.47,
+          "explicit_layout_shared": 345.1,
+          "explicit_media": 42.6,
+          "explicit_window_dom": 431.85,
+          "explicit_window_js": 4175.1,
+          "explicit_window_layout": 825.21,
+          "explicit_window_objects": 5434.71,
+          "heap_allocated": 8153.51,
+          "heap_unclassified": 1856.15,
+          "resident": 30260.52,
+          "resident_phys_footprint": 18982.49
+        }
+      }
+    },
+    "settle_l1": {
+      "timestamp": 1796773933.849094,
+      "process_count": 135,
+      "total_phys_bytes": 20157559880,
+      "total_phys_gib": 18.773,
+      "total_rss_bytes": 33981300736,
+      "total_rss_gib": 31.648,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2461.13,
+          "rss_mb": 729.94
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 321.0,
+          "rss_mb": 40.02
+        },
+        "tab": {
+          "count": 131,
+          "phys_mb": 16409.41,
+          "rss_mb": 31566.62
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.2,
+          "rss_mb": 70.52
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2461.13,
+          "rss_mb": 729.94,
+          "max_phys_mb": 2502.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 792.67,
+          "rss_mb": 630.31,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 462.65,
+          "rss_mb": 551.52,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 442.35,
+          "rss_mb": 503.98,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.23,
+          "rss_mb": 522.05,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 418.42,
+          "rss_mb": 521.22,
+          "max_phys_mb": 430.98
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 394.4,
+          "rss_mb": 320.89,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 387.24,
+          "rss_mb": 511.97,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 380.17,
+          "rss_mb": 486.94,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 380.06,
+          "rss_mb": 347.25,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 375.87,
+          "rss_mb": 372.97,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 41249,
+          "type": "tab",
+          "phys_mb": 369.79,
+          "rss_mb": 241.22,
+          "max_phys_mb": 491.34
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 358.18,
+          "rss_mb": 481.28,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 41077,
+          "type": "tab",
+          "phys_mb": 354.73,
+          "rss_mb": 423.47,
+          "max_phys_mb": 480.68
+        },
+        {
+          "pid": 41248,
+          "type": "tab",
+          "phys_mb": 346.09,
+          "rss_mb": 232.22,
+          "max_phys_mb": 490.18
+        }
+      ]
+    },
+    "settle_l2": {
+      "timestamp": 1796774008.9691179,
+      "process_count": 138,
+      "total_phys_bytes": 19714716168,
+      "total_phys_gib": 18.361,
+      "total_rss_bytes": 32713097216,
+      "total_rss_gib": 30.466,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2420.09,
+          "rss_mb": 746.42
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 328.02,
+          "rss_mb": 44.12
+        },
+        "tab": {
+          "count": 134,
+          "phys_mb": 16021.2,
+          "rss_mb": 30335.05
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.11,
+          "rss_mb": 72.05
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2420.09,
+          "rss_mb": 746.42,
+          "max_phys_mb": 2502.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 787.12,
+          "rss_mb": 433.69,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 472.15,
+          "rss_mb": 321.03,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 442.92,
+          "rss_mb": 316.19,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.12,
+          "rss_mb": 235.02,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 391.79,
+          "rss_mb": 319.27,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 390.38,
+          "rss_mb": 366.64,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 385.23,
+          "rss_mb": 445.86,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 378.8,
+          "rss_mb": 343.02,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 367.95,
+          "rss_mb": 439.3,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 367.48,
+          "rss_mb": 288.62,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 345.07,
+          "rss_mb": 305.61,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 340.6,
+          "rss_mb": 440.36,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 339.14,
+          "rss_mb": 354.55,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39667,
+          "type": "tab",
+          "phys_mb": 337.35,
+          "rss_mb": 345.66,
+          "max_phys_mb": 385.9
+        }
+      ],
+      "about_memory": {
+        "reported_processes": 138,
+        "mb": {
+          "explicit_dom_other": 8.5,
+          "explicit_gfx": 218.5,
+          "explicit_images": 269.61,
+          "explicit_js_non_window": 3637.77,
+          "explicit_layout_shared": 343.03,
+          "explicit_media": 42.67,
+          "explicit_window_dom": 429.87,
+          "explicit_window_js": 4206.93,
+          "explicit_window_layout": 826.87,
+          "explicit_window_objects": 5466.21,
+          "heap_allocated": 7989.3,
+          "heap_unclassified": 1809.43,
+          "resident": 30307.33,
+          "resident_phys_footprint": 18750.76
+        }
+      }
+    },
+    "after_minimize": {
+      "timestamp": 1796774017.3462,
+      "process_count": 139,
+      "total_phys_bytes": 18679477656,
+      "total_phys_gib": 17.397,
+      "total_rss_bytes": 37371641856,
+      "total_rss_gib": 34.805,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1932.06,
+          "rss_mb": 842.55
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 328.05,
+          "rss_mb": 39.98
+        },
+        "tab": {
+          "count": 135,
+          "phys_mb": 15521.89,
+          "rss_mb": 34689.3
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.14,
+          "rss_mb": 68.55
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1932.06,
+          "rss_mb": 842.55,
+          "max_phys_mb": 2502.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 755.26,
+          "rss_mb": 674.73,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 433.68,
+          "rss_mb": 544.16,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 424.99,
+          "rss_mb": 573.19,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 405.52,
+          "rss_mb": 540.14,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 393.62,
+          "rss_mb": 556.48,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 381.08,
+          "rss_mb": 542.09,
+          "max_phys_mb": 430.98
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 373.74,
+          "rss_mb": 485.5,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 371.23,
+          "rss_mb": 463.06,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 358.93,
+          "rss_mb": 416.48,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 355.18,
+          "rss_mb": 459.67,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 343.27,
+          "rss_mb": 379.67,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 335.13,
+          "rss_mb": 435.44,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 38600,
+          "type": "rdd",
+          "phys_mb": 328.05,
+          "rss_mb": 39.98,
+          "max_phys_mb": 395.74
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 324.35,
+          "rss_mb": 482.67,
+          "max_phys_mb": 495.15
+        }
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "timestamp": 1796773480.758962,
+      "process_count": 14,
+      "total_phys_bytes": 2604924472,
+      "total_phys_gib": 2.426,
+      "total_rss_bytes": 5015683072,
+      "total_rss_gib": 4.671,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 549.29,
+          "rss_mb": 926.08
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 21.67,
+          "rss_mb": 62.0
+        },
+        "tab": {
+          "count": 10,
+          "phys_mb": 1882.49,
+          "rss_mb": 3703.34
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 30.8,
+          "rss_mb": 91.91
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 553.34,
+          "rss_mb": 792.61,
+          "max_phys_mb": 585.57
+        },
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 549.29,
+          "rss_mb": 926.08,
+          "max_phys_mb": 587.62
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 474.51,
+          "rss_mb": 686.39,
+          "max_phys_mb": 474.51
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 384.52,
+          "rss_mb": 577.98,
+          "max_phys_mb": 402.57
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 327.86,
+          "rss_mb": 536.38,
+          "max_phys_mb": 357.11
+        },
+        {
+          "pid": 38632,
+          "type": "tab",
+          "phys_mb": 29.69,
+          "rss_mb": 195.27,
+          "max_phys_mb": 30.1
+        },
+        {
+          "pid": 38633,
+          "type": "tab",
+          "phys_mb": 28.31,
+          "rss_mb": 196.22,
+          "max_phys_mb": 29.49
+        },
+        {
+          "pid": 38599,
+          "type": "tab",
+          "phys_mb": 23.78,
+          "rss_mb": 192.25,
+          "max_phys_mb": 24.25
+        },
+        {
+          "pid": 38600,
+          "type": "rdd",
+          "phys_mb": 21.67,
+          "rss_mb": 62.0,
+          "max_phys_mb": 22.0
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 20.19,
+          "rss_mb": 176.5,
+          "max_phys_mb": 20.28
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 20.16,
+          "rss_mb": 174.89,
+          "max_phys_mb": 20.2
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 20.13,
+          "rss_mb": 174.86,
+          "max_phys_mb": 20.22
+        },
+        {
+          "pid": 38603,
+          "type": "utility",
+          "phys_mb": 15.66,
+          "rss_mb": 51.97,
+          "max_phys_mb": 16.14
+        },
+        {
+          "pid": 38637,
+          "type": "utility",
+          "phys_mb": 15.14,
+          "rss_mb": 39.94,
+          "max_phys_mb": 15.94
+        }
+      ],
+      "tabs_opened": 4
+    },
+    {
+      "timestamp": 1796773500.7638001,
+      "process_count": 22,
+      "total_phys_bytes": 4793552248,
+      "total_phys_gib": 4.464,
+      "total_rss_bytes": 8684355584,
+      "total_rss_gib": 8.088,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 856.6,
+          "rss_mb": 1101.88
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 28.89,
+          "rss_mb": 69.27
+        },
+        "tab": {
+          "count": 18,
+          "phys_mb": 3654.23,
+          "rss_mb": 7014.06
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.77,
+          "rss_mb": 96.84
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 856.6,
+          "rss_mb": 1101.88,
+          "max_phys_mb": 856.6
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 560.54,
+          "rss_mb": 799.19,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 469.15,
+          "rss_mb": 683.66,
+          "max_phys_mb": 488.99
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 456.15,
+          "rss_mb": 675.58,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 443.63,
+          "rss_mb": 662.19,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 369.54,
+          "rss_mb": 566.08,
+          "max_phys_mb": 405.51
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 333.66,
+          "rss_mb": 537.03,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 328.1,
+          "rss_mb": 536.3,
+          "max_phys_mb": 357.11
+        },
+        {
+          "pid": 38691,
+          "type": "tab",
+          "phys_mb": 238.96,
+          "rss_mb": 434.05,
+          "max_phys_mb": 246.07
+        },
+        {
+          "pid": 38721,
+          "type": "tab",
+          "phys_mb": 192.16,
+          "rss_mb": 368.88,
+          "max_phys_mb": 194.13
+        },
+        {
+          "pid": 38774,
+          "type": "tab",
+          "phys_mb": 54.77,
+          "rss_mb": 228.56,
+          "max_phys_mb": 55.72
+        },
+        {
+          "pid": 38775,
+          "type": "tab",
+          "phys_mb": 35.55,
+          "rss_mb": 212.73,
+          "max_phys_mb": 35.55
+        },
+        {
+          "pid": 38632,
+          "type": "tab",
+          "phys_mb": 29.8,
+          "rss_mb": 195.45,
+          "max_phys_mb": 30.1
+        },
+        {
+          "pid": 38600,
+          "type": "rdd",
+          "phys_mb": 28.89,
+          "rss_mb": 69.27,
+          "max_phys_mb": 42.0
+        },
+        {
+          "pid": 38633,
+          "type": "tab",
+          "phys_mb": 28.35,
+          "rss_mb": 196.28,
+          "max_phys_mb": 29.49
+        }
+      ],
+      "tabs_opened": 8
+    },
+    {
+      "timestamp": 1796773521.238581,
+      "process_count": 25,
+      "total_phys_bytes": 6149037904,
+      "total_phys_gib": 5.727,
+      "total_rss_bytes": 10757914624,
+      "total_rss_gib": 10.019,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 812.57,
+          "rss_mb": 1093.58
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 29.86,
+          "rss_mb": 70.27
+        },
+        "tab": {
+          "count": 21,
+          "phys_mb": 4989.98,
+          "rss_mb": 8998.86
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.77,
+          "rss_mb": 96.84
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 812.57,
+          "rss_mb": 1093.58,
+          "max_phys_mb": 856.8
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 559.51,
+          "rss_mb": 798.56,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 483.18,
+          "rss_mb": 693.59,
+          "max_phys_mb": 499.98
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 479.3,
+          "rss_mb": 694.62,
+          "max_phys_mb": 492.73
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 442.96,
+          "rss_mb": 662.44,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 442.62,
+          "rss_mb": 661.38,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 389.16,
+          "rss_mb": 603.19,
+          "max_phys_mb": 390.91
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 369.55,
+          "rss_mb": 566.09,
+          "max_phys_mb": 405.51
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 328.13,
+          "rss_mb": 536.31,
+          "max_phys_mb": 357.11
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 326.22,
+          "rss_mb": 529.88,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 38776,
+          "type": "tab",
+          "phys_mb": 301.79,
+          "rss_mb": 498.64,
+          "max_phys_mb": 383.72
+        },
+        {
+          "pid": 38829,
+          "type": "tab",
+          "phys_mb": 262.94,
+          "rss_mb": 460.22,
+          "max_phys_mb": 277.97
+        },
+        {
+          "pid": 38691,
+          "type": "tab",
+          "phys_mb": 234.74,
+          "rss_mb": 432.72,
+          "max_phys_mb": 246.07
+        },
+        {
+          "pid": 38721,
+          "type": "tab",
+          "phys_mb": 160.88,
+          "rss_mb": 342.38,
+          "max_phys_mb": 194.13
+        },
+        {
+          "pid": 38774,
+          "type": "tab",
+          "phys_mb": 40.92,
+          "rss_mb": 219.45,
+          "max_phys_mb": 57.72
+        }
+      ],
+      "tabs_opened": 12
+    },
+    {
+      "timestamp": 1796773552.618409,
+      "process_count": 36,
+      "total_phys_bytes": 8488862104,
+      "total_phys_gib": 7.906,
+      "total_rss_bytes": 15128674304,
+      "total_rss_gib": 14.09,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1235.55,
+          "rss_mb": 1413.09
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 47.81,
+          "rss_mb": 88.28
+        },
+        "tab": {
+          "count": 32,
+          "phys_mb": 6780.44,
+          "rss_mb": 12829.38
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.8,
+          "rss_mb": 97.08
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1235.55,
+          "rss_mb": 1413.09,
+          "max_phys_mb": 1239.84
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 557.78,
+          "rss_mb": 795.88,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 533.82,
+          "rss_mb": 736.08,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38842,
+          "type": "tab",
+          "phys_mb": 486.37,
+          "rss_mb": 701.23,
+          "max_phys_mb": 508.04
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 479.12,
+          "rss_mb": 696.06,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 474.9,
+          "rss_mb": 685.52,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 443.34,
+          "rss_mb": 661.58,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 440.71,
+          "rss_mb": 660.44,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38932,
+          "type": "tab",
+          "phys_mb": 425.58,
+          "rss_mb": 644.92,
+          "max_phys_mb": 425.58
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 371.62,
+          "rss_mb": 589.3,
+          "max_phys_mb": 390.91
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 369.69,
+          "rss_mb": 566.09,
+          "max_phys_mb": 405.51
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 315.82,
+          "rss_mb": 519.58,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 311.52,
+          "rss_mb": 519.83,
+          "max_phys_mb": 357.11
+        },
+        {
+          "pid": 38776,
+          "type": "tab",
+          "phys_mb": 291.61,
+          "rss_mb": 489.27,
+          "max_phys_mb": 383.72
+        },
+        {
+          "pid": 38829,
+          "type": "tab",
+          "phys_mb": 261.49,
+          "rss_mb": 459.42,
+          "max_phys_mb": 277.97
+        }
+      ],
+      "tabs_opened": 16
+    },
+    {
+      "timestamp": 1796773583.091222,
+      "process_count": 39,
+      "total_phys_bytes": 9563461232,
+      "total_phys_gib": 8.907,
+      "total_rss_bytes": 16917839872,
+      "total_rss_gib": 15.756,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1307.48,
+          "rss_mb": 1514.83
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 47.81,
+          "rss_mb": 88.28
+        },
+        "tab": {
+          "count": 35,
+          "phys_mb": 7733.34,
+          "rss_mb": 14433.92
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.8,
+          "rss_mb": 97.08
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1307.48,
+          "rss_mb": 1514.83,
+          "max_phys_mb": 1311.23
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 548.06,
+          "rss_mb": 786.11,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 524.79,
+          "rss_mb": 727.77,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 473.99,
+          "rss_mb": 689.14,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 470.29,
+          "rss_mb": 682.47,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 38842,
+          "type": "tab",
+          "phys_mb": 468.23,
+          "rss_mb": 682.7,
+          "max_phys_mb": 508.04
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 440.73,
+          "rss_mb": 660.44,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 430.1,
+          "rss_mb": 648.84,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 38932,
+          "type": "tab",
+          "phys_mb": 409.27,
+          "rss_mb": 632.91,
+          "max_phys_mb": 436.61
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 371.62,
+          "rss_mb": 573.3,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 371.55,
+          "rss_mb": 589.92,
+          "max_phys_mb": 390.91
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 369.69,
+          "rss_mb": 566.09,
+          "max_phys_mb": 405.51
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 315.99,
+          "rss_mb": 519.56,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 311.72,
+          "rss_mb": 519.91,
+          "max_phys_mb": 357.11
+        },
+        {
+          "pid": 38776,
+          "type": "tab",
+          "phys_mb": 291.65,
+          "rss_mb": 489.28,
+          "max_phys_mb": 383.72
+        }
+      ],
+      "tabs_opened": 20
+    },
+    {
+      "timestamp": 1796773609.5242429,
+      "process_count": 45,
+      "total_phys_bytes": 10204838592,
+      "total_phys_gib": 9.504,
+      "total_rss_bytes": 18255167488,
+      "total_rss_gib": 17.001,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1514.02,
+          "rss_mb": 1572.53
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 59.17,
+          "rss_mb": 87.14
+        },
+        "tab": {
+          "count": 41,
+          "phys_mb": 8126.96,
+          "rss_mb": 15663.0
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.94,
+          "rss_mb": 86.81
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1514.02,
+          "rss_mb": 1572.53,
+          "max_phys_mb": 1566.09
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 522.84,
+          "rss_mb": 720.83,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 475.65,
+          "rss_mb": 682.91,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38842,
+          "type": "tab",
+          "phys_mb": 468.18,
+          "rss_mb": 675.84,
+          "max_phys_mb": 508.04
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 429.32,
+          "rss_mb": 595.36,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 417.6,
+          "rss_mb": 614.36,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38932,
+          "type": "tab",
+          "phys_mb": 408.79,
+          "rss_mb": 626.83,
+          "max_phys_mb": 436.61
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 375.76,
+          "rss_mb": 567.62,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 370.68,
+          "rss_mb": 572.39,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39157,
+          "type": "tab",
+          "phys_mb": 339.88,
+          "rss_mb": 543.2,
+          "max_phys_mb": 343.08
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 320.13,
+          "rss_mb": 516.12,
+          "max_phys_mb": 321.79
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 309.65,
+          "rss_mb": 509.39,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 304.52,
+          "rss_mb": 490.92,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 303.8,
+          "rss_mb": 504.62,
+          "max_phys_mb": 390.91
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 275.1,
+          "rss_mb": 456.16,
+          "max_phys_mb": 357.11
+        }
+      ],
+      "tabs_opened": 24
+    },
+    {
+      "timestamp": 1796773633.7776902,
+      "process_count": 50,
+      "total_phys_bytes": 10919625024,
+      "total_phys_gib": 10.17,
+      "total_rss_bytes": 19116048384,
+      "total_rss_gib": 17.803,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1565.01,
+          "rss_mb": 1537.84
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 150.91,
+          "rss_mb": 172.7
+        },
+        "tab": {
+          "count": 46,
+          "phys_mb": 8666.11,
+          "rss_mb": 16433.33
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.74,
+          "rss_mb": 86.61
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1565.01,
+          "rss_mb": 1537.84,
+          "max_phys_mb": 1608.63
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 465.39,
+          "rss_mb": 672.58,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 444.82,
+          "rss_mb": 548.48,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 404.76,
+          "rss_mb": 573.77,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 401.93,
+          "rss_mb": 597.59,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 398.68,
+          "rss_mb": 593.3,
+          "max_phys_mb": 419.85
+        },
+        {
+          "pid": 38842,
+          "type": "tab",
+          "phys_mb": 395.93,
+          "rss_mb": 466.61,
+          "max_phys_mb": 508.04
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 345.74,
+          "rss_mb": 534.78,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39157,
+          "type": "tab",
+          "phys_mb": 333.96,
+          "rss_mb": 522.64,
+          "max_phys_mb": 343.08
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 319.94,
+          "rss_mb": 489.7,
+          "max_phys_mb": 321.79
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 318.65,
+          "rss_mb": 445.98,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 38932,
+          "type": "tab",
+          "phys_mb": 308.97,
+          "rss_mb": 455.97,
+          "max_phys_mb": 436.61
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 307.68,
+          "rss_mb": 507.42,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 303.88,
+          "rss_mb": 490.28,
+          "max_phys_mb": 352.3
+        },
+        {
+          "pid": 39367,
+          "type": "tab",
+          "phys_mb": 303.66,
+          "rss_mb": 495.25,
+          "max_phys_mb": 319.13
+        }
+      ],
+      "tabs_opened": 28
+    },
+    {
+      "timestamp": 1796773654.534543,
+      "process_count": 52,
+      "total_phys_bytes": 11348769008,
+      "total_phys_gib": 10.569,
+      "total_rss_bytes": 19142557696,
+      "total_rss_gib": 17.828,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1646.04,
+          "rss_mb": 1454.91
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 151.06,
+          "rss_mb": 147.56
+        },
+        "tab": {
+          "count": 48,
+          "phys_mb": 8993.97,
+          "rss_mb": 16566.22
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.95,
+          "rss_mb": 87.08
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1646.04,
+          "rss_mb": 1454.91,
+          "max_phys_mb": 1646.04
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 463.85,
+          "rss_mb": 666.14,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 431.48,
+          "rss_mb": 502.75,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 406.3,
+          "rss_mb": 476.02,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 398.91,
+          "rss_mb": 585.92,
+          "max_phys_mb": 419.85
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 389.32,
+          "rss_mb": 504.98,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 366.67,
+          "rss_mb": 496.16,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 346.34,
+          "rss_mb": 481.59,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39669,
+          "type": "tab",
+          "phys_mb": 333.79,
+          "rss_mb": 535.19,
+          "max_phys_mb": 336.96
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 303.41,
+          "rss_mb": 501.0,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 39157,
+          "type": "tab",
+          "phys_mb": 303.1,
+          "rss_mb": 415.08,
+          "max_phys_mb": 343.08
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 276.35,
+          "rss_mb": 426.89,
+          "max_phys_mb": 390.91
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 275.27,
+          "rss_mb": 411.66,
+          "max_phys_mb": 321.79
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 270.52,
+          "rss_mb": 453.61,
+          "max_phys_mb": 405.51
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 262.51,
+          "rss_mb": 441.5,
+          "max_phys_mb": 357.11
+        }
+      ],
+      "tabs_opened": 32
+    },
+    {
+      "timestamp": 1796773685.7637608,
+      "process_count": 70,
+      "total_phys_bytes": 12398009888,
+      "total_phys_gib": 11.547,
+      "total_rss_bytes": 22183804928,
+      "total_rss_gib": 20.66,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1762.79,
+          "rss_mb": 1302.34
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 150.91,
+          "rss_mb": 46.61
+        },
+        "tab": {
+          "count": 66,
+          "phys_mb": 9877.7,
+          "rss_mb": 19729.27
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.27,
+          "rss_mb": 77.91
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1762.79,
+          "rss_mb": 1302.34,
+          "max_phys_mb": 1779.68
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 466.45,
+          "rss_mb": 452.33,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 428.38,
+          "rss_mb": 636.89,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 396.1,
+          "rss_mb": 527.77,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 385.03,
+          "rss_mb": 496.31,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 384.91,
+          "rss_mb": 451.55,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 342.73,
+          "rss_mb": 456.28,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 324.28,
+          "rss_mb": 450.73,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 316.76,
+          "rss_mb": 460.92,
+          "max_phys_mb": 419.85
+        },
+        {
+          "pid": 39669,
+          "type": "tab",
+          "phys_mb": 303.5,
+          "rss_mb": 453.0,
+          "max_phys_mb": 336.96
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 303.4,
+          "rss_mb": 352.78,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 297.9,
+          "rss_mb": 465.8,
+          "max_phys_mb": 313.23
+        },
+        {
+          "pid": 39157,
+          "type": "tab",
+          "phys_mb": 286.54,
+          "rss_mb": 398.33,
+          "max_phys_mb": 343.08
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 280.4,
+          "rss_mb": 429.52,
+          "max_phys_mb": 321.79
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 270.32,
+          "rss_mb": 330.39,
+          "max_phys_mb": 405.51
+        }
+      ],
+      "tabs_opened": 36
+    },
+    {
+      "timestamp": 1796773718.098391,
+      "process_count": 87,
+      "total_phys_bytes": 13895410264,
+      "total_phys_gib": 12.941,
+      "total_rss_bytes": 26877640704,
+      "total_rss_gib": 25.032,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 1823.23,
+          "rss_mb": 1355.72
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 155.13,
+          "rss_mb": 51.88
+        },
+        "tab": {
+          "count": 83,
+          "phys_mb": 11241.12,
+          "rss_mb": 24146.59
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.22,
+          "rss_mb": 78.33
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 1823.23,
+          "rss_mb": 1355.72,
+          "max_phys_mb": 1824.35
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 537.98,
+          "rss_mb": 655.64,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 478.18,
+          "rss_mb": 693.83,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 472.31,
+          "rss_mb": 508.86,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 415.44,
+          "rss_mb": 514.33,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 385.77,
+          "rss_mb": 454.0,
+          "max_phys_mb": 513.87
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 384.77,
+          "rss_mb": 550.84,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 384.6,
+          "rss_mb": 496.19,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 375.51,
+          "rss_mb": 501.3,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 340.84,
+          "rss_mb": 454.2,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 316.36,
+          "rss_mb": 446.2,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 308.99,
+          "rss_mb": 453.11,
+          "max_phys_mb": 419.85
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 305.37,
+          "rss_mb": 468.81,
+          "max_phys_mb": 313.23
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 304.24,
+          "rss_mb": 368.94,
+          "max_phys_mb": 482.35
+        },
+        {
+          "pid": 39157,
+          "type": "tab",
+          "phys_mb": 284.02,
+          "rss_mb": 395.16,
+          "max_phys_mb": 343.08
+        }
+      ],
+      "tabs_opened": 40
+    },
+    {
+      "timestamp": 1796773747.670825,
+      "process_count": 103,
+      "total_phys_bytes": 15323548128,
+      "total_phys_gib": 14.271,
+      "total_rss_bytes": 29170663424,
+      "total_rss_gib": 27.167,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2072.46,
+          "rss_mb": 1311.06
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 154.59,
+          "rss_mb": 46.81
+        },
+        "tab": {
+          "count": 99,
+          "phys_mb": 12354.33,
+          "rss_mb": 26387.59
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.28,
+          "rss_mb": 73.84
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2072.46,
+          "rss_mb": 1311.06,
+          "max_phys_mb": 2152.88
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 704.34,
+          "rss_mb": 701.88,
+          "max_phys_mb": 726.13
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 473.68,
+          "rss_mb": 358.75,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 439.12,
+          "rss_mb": 485.91,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 427.06,
+          "rss_mb": 571.42,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 392.51,
+          "rss_mb": 489.12,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 381.38,
+          "rss_mb": 558.47,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 379.34,
+          "rss_mb": 393.69,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 377.42,
+          "rss_mb": 343.98,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 366.15,
+          "rss_mb": 415.05,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 40151,
+          "type": "tab",
+          "phys_mb": 340.41,
+          "rss_mb": 511.17,
+          "max_phys_mb": 340.41
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 339.82,
+          "rss_mb": 361.91,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 326.88,
+          "rss_mb": 503.2,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 309.26,
+          "rss_mb": 452.66,
+          "max_phys_mb": 419.85
+        },
+        {
+          "pid": 38630,
+          "type": "tab",
+          "phys_mb": 303.7,
+          "rss_mb": 271.09,
+          "max_phys_mb": 482.35
+        }
+      ],
+      "tabs_opened": 44
+    },
+    {
+      "timestamp": 1796773781.470103,
+      "process_count": 111,
+      "total_phys_bytes": 16091301808,
+      "total_phys_gib": 14.986,
+      "total_rss_bytes": 29799432192,
+      "total_rss_gib": 27.753,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2023.92,
+          "rss_mb": 1034.69
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 157.19,
+          "rss_mb": 46.72
+        },
+        "tab": {
+          "count": 107,
+          "phys_mb": 13133.1,
+          "rss_mb": 27264.38
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.66,
+          "rss_mb": 73.17
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2023.92,
+          "rss_mb": 1034.69,
+          "max_phys_mb": 2152.88
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 627.67,
+          "rss_mb": 586.75,
+          "max_phys_mb": 726.13
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 481.78,
+          "rss_mb": 395.64,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 436.37,
+          "rss_mb": 564.16,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 428.01,
+          "rss_mb": 622.83,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 393.05,
+          "rss_mb": 429.67,
+          "max_phys_mb": 542.71
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 388.43,
+          "rss_mb": 566.08,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 384.68,
+          "rss_mb": 445.33,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 381.52,
+          "rss_mb": 365.45,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 366.9,
+          "rss_mb": 487.42,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 363.35,
+          "rss_mb": 413.8,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 345.82,
+          "rss_mb": 486.41,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 339.87,
+          "rss_mb": 306.91,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 327.28,
+          "rss_mb": 367.02,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 308.98,
+          "rss_mb": 232.41,
+          "max_phys_mb": 419.85
+        }
+      ],
+      "tabs_opened": 48
+    },
+    {
+      "timestamp": 1796773812.270456,
+      "process_count": 122,
+      "total_phys_bytes": 16623225792,
+      "total_phys_gib": 15.482,
+      "total_rss_bytes": 31803113472,
+      "total_rss_gib": 29.619,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2215.2,
+          "rss_mb": 1069.22
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 157.19,
+          "rss_mb": 43.64
+        },
+        "tab": {
+          "count": 118,
+          "phys_mb": 13448.84,
+          "rss_mb": 29143.95
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.92,
+          "rss_mb": 73.0
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2215.2,
+          "rss_mb": 1069.22,
+          "max_phys_mb": 2246.07
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 628.9,
+          "rss_mb": 588.22,
+          "max_phys_mb": 726.13
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 467.59,
+          "rss_mb": 511.64,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.97,
+          "rss_mb": 510.56,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 397.99,
+          "rss_mb": 489.66,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 387.63,
+          "rss_mb": 457.39,
+          "max_phys_mb": 542.71
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 383.43,
+          "rss_mb": 334.28,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 377.67,
+          "rss_mb": 421.95,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 377.35,
+          "rss_mb": 439.84,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 367.95,
+          "rss_mb": 492.59,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 354.76,
+          "rss_mb": 529.84,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 341.12,
+          "rss_mb": 309.22,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 326.67,
+          "rss_mb": 368.19,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 319.79,
+          "rss_mb": 419.94,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 309.1,
+          "rss_mb": 250.7,
+          "max_phys_mb": 419.85
+        }
+      ],
+      "tabs_opened": 52
+    },
+    {
+      "timestamp": 1796773834.752216,
+      "process_count": 125,
+      "total_phys_bytes": 17170737000,
+      "total_phys_gib": 15.991,
+      "total_rss_bytes": 31800442880,
+      "total_rss_gib": 29.616,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2265.34,
+          "rss_mb": 1078.81
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 262.64,
+          "rss_mb": 149.38
+        },
+        "tab": {
+          "count": 121,
+          "phys_mb": 13815.23,
+          "rss_mb": 29027.38
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.08,
+          "rss_mb": 71.7
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2265.34,
+          "rss_mb": 1078.81,
+          "max_phys_mb": 2305.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 859.25,
+          "rss_mb": 705.27,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 459.2,
+          "rss_mb": 501.06,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 433.61,
+          "rss_mb": 340.56,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 384.21,
+          "rss_mb": 447.72,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 381.68,
+          "rss_mb": 420.48,
+          "max_phys_mb": 542.71
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 376.82,
+          "rss_mb": 311.25,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 375.06,
+          "rss_mb": 479.56,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 364.46,
+          "rss_mb": 458.86,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 358.01,
+          "rss_mb": 532.58,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 356.76,
+          "rss_mb": 416.92,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 343.85,
+          "rss_mb": 442.28,
+          "max_phys_mb": 447.07
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 340.99,
+          "rss_mb": 297.3,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 328.23,
+          "rss_mb": 351.53,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 39568,
+          "type": "tab",
+          "phys_mb": 309.09,
+          "rss_mb": 250.58,
+          "max_phys_mb": 419.85
+        }
+      ],
+      "tabs_opened": 56
+    },
+    {
+      "timestamp": 1796773854.700644,
+      "process_count": 127,
+      "total_phys_bytes": 17804891432,
+      "total_phys_gib": 16.582,
+      "total_rss_bytes": 31643041792,
+      "total_rss_gib": 29.47,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2323.79,
+          "rss_mb": 1073.59
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 262.64,
+          "rss_mb": 45.64
+        },
+        "tab": {
+          "count": 123,
+          "phys_mb": 14361.67,
+          "rss_mb": 28987.81
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.97,
+          "rss_mb": 70.11
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2323.79,
+          "rss_mb": 1073.59,
+          "max_phys_mb": 2340.13
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 814.48,
+          "rss_mb": 613.86,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 459.67,
+          "rss_mb": 441.22,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 433.58,
+          "rss_mb": 505.91,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 433.53,
+          "rss_mb": 452.08,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 383.25,
+          "rss_mb": 416.78,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 380.91,
+          "rss_mb": 294.86,
+          "max_phys_mb": 542.71
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 378.12,
+          "rss_mb": 345.0,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 375.45,
+          "rss_mb": 406.44,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 375.38,
+          "rss_mb": 479.3,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 365.49,
+          "rss_mb": 409.05,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 363.34,
+          "rss_mb": 277.03,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 40330,
+          "type": "tab",
+          "phys_mb": 353.12,
+          "rss_mb": 431.31,
+          "max_phys_mb": 444.09
+        },
+        {
+          "pid": 38634,
+          "type": "tab",
+          "phys_mb": 341.27,
+          "rss_mb": 287.28,
+          "max_phys_mb": 495.15
+        },
+        {
+          "pid": 39811,
+          "type": "tab",
+          "phys_mb": 334.68,
+          "rss_mb": 428.53,
+          "max_phys_mb": 447.07
+        }
+      ],
+      "tabs_opened": 60
+    },
+    {
+      "timestamp": 1796773874.4359381,
+      "process_count": 130,
+      "total_phys_bytes": 18727150736,
+      "total_phys_gib": 17.441,
+      "total_rss_bytes": 32504463360,
+      "total_rss_gib": 30.272,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2309.79,
+          "rss_mb": 1024.98
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 280.56,
+          "rss_mb": 63.81
+        },
+        "tab": {
+          "count": 126,
+          "phys_mb": 15237.14,
+          "rss_mb": 29836.67
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.11,
+          "rss_mb": 73.2
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2309.79,
+          "rss_mb": 1024.98,
+          "max_phys_mb": 2361.26
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 808.76,
+          "rss_mb": 617.42,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 478.34,
+          "rss_mb": 507.41,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 458.4,
+          "rss_mb": 472.09,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38776,
+          "type": "tab",
+          "phys_mb": 440.34,
+          "rss_mb": 534.38,
+          "max_phys_mb": 546.77
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.65,
+          "rss_mb": 360.44,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 41077,
+          "type": "tab",
+          "phys_mb": 413.82,
+          "rss_mb": 563.81,
+          "max_phys_mb": 480.68
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 399.38,
+          "rss_mb": 445.58,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 392.96,
+          "rss_mb": 465.42,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 379.15,
+          "rss_mb": 270.59,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 374.63,
+          "rss_mb": 468.08,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 372.21,
+          "rss_mb": 280.17,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 362.6,
+          "rss_mb": 439.48,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 39013,
+          "type": "tab",
+          "phys_mb": 344.08,
+          "rss_mb": 376.5,
+          "max_phys_mb": 412.7
+        },
+        {
+          "pid": 38936,
+          "type": "tab",
+          "phys_mb": 341.37,
+          "rss_mb": 469.62,
+          "max_phys_mb": 363.44
+        }
+      ],
+      "tabs_opened": 64
+    },
+    {
+      "timestamp": 1796773895.5482318,
+      "process_count": 133,
+      "total_phys_bytes": 19847837552,
+      "total_phys_gib": 18.485,
+      "total_rss_bytes": 32787595264,
+      "total_rss_gib": 30.536,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2396.01,
+          "rss_mb": 1025.89
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 395.7,
+          "rss_mb": 165.95
+        },
+        "tab": {
+          "count": 129,
+          "phys_mb": 16104.45,
+          "rss_mb": 30005.0
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.2,
+          "rss_mb": 71.84
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2396.01,
+          "rss_mb": 1025.89,
+          "max_phys_mb": 2427.87
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 788.54,
+          "rss_mb": 509.45,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 41249,
+          "type": "tab",
+          "phys_mb": 476.76,
+          "rss_mb": 658.17,
+          "max_phys_mb": 491.34
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 458.37,
+          "rss_mb": 484.95,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 443.92,
+          "rss_mb": 480.45,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 433.51,
+          "rss_mb": 242.86,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 41248,
+          "type": "tab",
+          "phys_mb": 427.1,
+          "rss_mb": 569.52,
+          "max_phys_mb": 490.18
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 397.69,
+          "rss_mb": 283.89,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 38600,
+          "type": "rdd",
+          "phys_mb": 395.7,
+          "rss_mb": 165.95,
+          "max_phys_mb": 395.74
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 385.87,
+          "rss_mb": 445.73,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 376.93,
+          "rss_mb": 267.28,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 374.37,
+          "rss_mb": 244.47,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 41077,
+          "type": "tab",
+          "phys_mb": 368.51,
+          "rss_mb": 509.2,
+          "max_phys_mb": 480.68
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 364.73,
+          "rss_mb": 403.09,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 355.02,
+          "rss_mb": 410.56,
+          "max_phys_mb": 448.45
+        }
+      ],
+      "tabs_opened": 68
+    },
+    {
+      "timestamp": 1796773908.723038,
+      "process_count": 134,
+      "total_phys_bytes": 19918538448,
+      "total_phys_gib": 18.551,
+      "total_rss_bytes": 32683425792,
+      "total_rss_gib": 30.439,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 2490.09,
+          "rss_mb": 1016.11
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 320.94,
+          "rss_mb": 44.03
+        },
+        "tab": {
+          "count": 130,
+          "phys_mb": 16152.74,
+          "rss_mb": 30037.94
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.03,
+          "rss_mb": 71.27
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 38559,
+          "type": "parent",
+          "phys_mb": 2490.09,
+          "rss_mb": 1016.11,
+          "max_phys_mb": 2502.1
+        },
+        {
+          "pid": 38813,
+          "type": "tab",
+          "phys_mb": 791.65,
+          "rss_mb": 500.39,
+          "max_phys_mb": 900.0
+        },
+        {
+          "pid": 38605,
+          "type": "tab",
+          "phys_mb": 461.6,
+          "rss_mb": 353.8,
+          "max_phys_mb": 587.76
+        },
+        {
+          "pid": 38604,
+          "type": "tab",
+          "phys_mb": 442.07,
+          "rss_mb": 347.94,
+          "max_phys_mb": 555.2
+        },
+        {
+          "pid": 38606,
+          "type": "tab",
+          "phys_mb": 432.17,
+          "rss_mb": 244.33,
+          "max_phys_mb": 551.62
+        },
+        {
+          "pid": 39156,
+          "type": "tab",
+          "phys_mb": 397.85,
+          "rss_mb": 368.08,
+          "max_phys_mb": 445.38
+        },
+        {
+          "pid": 40009,
+          "type": "tab",
+          "phys_mb": 377.09,
+          "rss_mb": 269.3,
+          "max_phys_mb": 493.79
+        },
+        {
+          "pid": 38641,
+          "type": "tab",
+          "phys_mb": 376.8,
+          "rss_mb": 288.17,
+          "max_phys_mb": 442.76
+        },
+        {
+          "pid": 41249,
+          "type": "tab",
+          "phys_mb": 374.31,
+          "rss_mb": 502.92,
+          "max_phys_mb": 491.34
+        },
+        {
+          "pid": 38843,
+          "type": "tab",
+          "phys_mb": 374.17,
+          "rss_mb": 430.0,
+          "max_phys_mb": 546.98
+        },
+        {
+          "pid": 38677,
+          "type": "tab",
+          "phys_mb": 367.79,
+          "rss_mb": 375.77,
+          "max_phys_mb": 497.95
+        },
+        {
+          "pid": 41077,
+          "type": "tab",
+          "phys_mb": 364.74,
+          "rss_mb": 314.83,
+          "max_phys_mb": 480.68
+        },
+        {
+          "pid": 38824,
+          "type": "tab",
+          "phys_mb": 354.93,
+          "rss_mb": 396.23,
+          "max_phys_mb": 448.45
+        },
+        {
+          "pid": 39667,
+          "type": "tab",
+          "phys_mb": 349.02,
+          "rss_mb": 396.03,
+          "max_phys_mb": 385.9
+        },
+        {
+          "pid": 41248,
+          "type": "tab",
+          "phys_mb": 345.16,
+          "rss_mb": 486.83,
+          "max_phys_mb": 490.18
+        }
+      ],
+      "tabs_opened": 70
+    }
+  ],
+  "load_summary": {
+    "opened": 70,
+    "ok_authenticated": 30,
+    "ok_public": 39,
+    "login_wall": 1,
+    "captcha_gated": 0,
+    "error_or_timeout": 0,
+    "crashed": 0,
+    "dom_nodes_before_total": 262056,
+    "dom_nodes_after_total": 329996,
+    "images_loaded_before_total": 2592,
+    "images_loaded_after_total": 3613,
+    "canvases_total": 156,
+    "sum_wave_load_delta_mb": 12596.0,
+    "sum_interaction_delta_mb": 5958.7,
+    "by_category": {
+      "google_workspace_ai": {
+        "total": 8,
+        "ok_authenticated": 7,
+        "ok_public": 0,
+        "login_wall": 1,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "video_streaming": {
+        "total": 8,
+        "ok_authenticated": 7,
+        "ok_public": 1,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "github_dev": {
+        "total": 8,
+        "ok_authenticated": 8,
+        "ok_public": 0,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "social_feeds": {
+        "total": 8,
+        "ok_authenticated": 6,
+        "ok_public": 2,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "wasm_bi_dev": {
+        "total": 8,
+        "ok_authenticated": 0,
+        "ok_public": 8,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "webgl_maps": {
+        "total": 8,
+        "ok_authenticated": 2,
+        "ok_public": 6,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "finance_news": {
+        "total": 8,
+        "ok_authenticated": 0,
+        "ok_public": 8,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "galleries_media": {
+        "total": 7,
+        "ok_authenticated": 0,
+        "ok_public": 7,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      },
+      "pdf_mega_dom": {
+        "total": 7,
+        "ok_authenticated": 0,
+        "ok_public": 7,
+        "login_wall": 0,
+        "captcha_gated": 0,
+        "error_or_timeout": 0,
+        "crashed": 0
+      }
+    },
+    "avg_incremental_phys_mb_per_tab": 265.5
+  },
+  "tabs": [
+    {
+      "idx": 1,
+      "seq": 1,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://gemini.google.com/app",
+      "final_url": "https://gemini.google.com/app",
+      "title": "<private:gemini.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 603,
+      "dom_nodes": 1222,
+      "images_loaded_before": 2,
+      "images_loaded": 6,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 218.6,
+      "pid_phys_after_mb": 346.7,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gemini_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 2,
+      "seq": 2,
+      "category": "video_streaming",
+      "interaction_kind": "video_watch",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "final_url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "title": "(3) Let's build GPT: from scratch, in code, spelled out. - YouTube",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 6060,
+      "dom_nodes": 18519,
+      "images_loaded_before": 0,
+      "images_loaded": 64,
+      "canvases": 0,
+      "scroll_height_after": 7542,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 381.6,
+      "pid_phys_after_mb": 585.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "video_comments_scroll"
+      ],
+      "auth_signals": [
+        "youtube_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 3,
+      "seq": 3,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/mozilla-firefox/firefox/blob/main/js/src/gc/GC.cpp",
+      "final_url": "https://github.com/mozilla-firefox/firefox/blob/main/js/src/gc/GC.cpp",
+      "title": "firefox/js/src/gc/GC.cpp at main · mozilla-firefox/firefox",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 9245,
+      "dom_nodes": 10291,
+      "images_loaded_before": 2,
+      "images_loaded": 2,
+      "canvases": 0,
+      "scroll_height_after": 125974,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 374.4,
+      "pid_phys_after_mb": 384.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 4,
+      "seq": 4,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://x.com/home",
+      "final_url": "https://x.com/home",
+      "title": "<private:x.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2509,
+      "dom_nodes": 2872,
+      "images_loaded_before": 37,
+      "images_loaded": 39,
+      "canvases": 0,
+      "scroll_height_after": 16478,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 397.8,
+      "pid_phys_after_mb": 474.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "x_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 5,
+      "seq": 5,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "wasm_canvas_bi",
+      "url": "https://play.grafana.org/",
+      "final_url": "https://play.grafana.org/d/to6j8mh/grafana-play-home?from=now-6h&to=now&timezone=utc",
+      "title": "Grafana Play Home - Examples - Dashboards - Grafana",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 297,
+      "dom_nodes": 642,
+      "images_loaded_before": 1,
+      "images_loaded": 2,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 295.0,
+      "pid_phys_after_mb": 471.2,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "grafana_panels_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 6,
+      "seq": 6,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://www.google.com/maps/@37.7749,-122.4194,13z",
+      "final_url": "https://www.google.com/maps/@37.7834676,-122.4410524,13.25z",
+      "title": "Google Maps",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 722,
+      "dom_nodes": 572,
+      "images_loaded_before": 8,
+      "images_loaded": 10,
+      "canvases": 3,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 248.9,
+      "pid_phys_after_mb": 349.0,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [
+        "google_account"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 7,
+      "seq": 7,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "final_url": "https://finance.yahoo.com/quote/NVDA/",
+      "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 5520,
+      "dom_nodes": 5845,
+      "images_loaded_before": 3,
+      "images_loaded": 24,
+      "canvases": 29,
+      "scroll_height_after": 6052,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 402.7,
+      "pid_phys_after_mb": 472.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 8,
+      "seq": 8,
+      "category": "galleries_media",
+      "interaction_kind": "infinite_feed",
+      "url": "https://unsplash.com/",
+      "final_url": "https://unsplash.com/",
+      "title": "Beautiful Free Images & Pictures | Unsplash",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1477,
+      "dom_nodes": 3833,
+      "images_loaded_before": 17,
+      "images_loaded": 113,
+      "canvases": 0,
+      "scroll_height_after": 12067,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 146.8,
+      "pid_phys_after_mb": 239.0,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 9,
+      "seq": 9,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "pdf_viewer",
+      "url": "https://arxiv.org/pdf/2412.19437",
+      "final_url": "https://arxiv.org/pdf/2412.19437",
+      "title": "2412.19437v2.pdf",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1364,
+      "dom_nodes": 2911,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 11,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 125.8,
+      "pid_phys_after_mb": 379.2,
+      "interaction_steps": 16,
+      "interaction_actions": [
+        "pdf_sweep_16"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 10,
+      "seq": 10,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://mail.google.com/mail/u/0/",
+      "final_url": "https://mail.google.com/mail/u/0/",
+      "title": "<private:mail.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 3185,
+      "dom_nodes": 3391,
+      "images_loaded_before": 87,
+      "images_loaded": 96,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 425.6,
+      "pid_phys_after_mb": 494.9,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gmail_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 11,
+      "seq": 11,
+      "category": "video_streaming",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.youtube.com/",
+      "final_url": "https://www.youtube.com/",
+      "title": "(3) YouTube",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 4945,
+      "dom_nodes": 8100,
+      "images_loaded_before": 18,
+      "images_loaded": 127,
+      "canvases": 0,
+      "scroll_height_after": 9315,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 255.1,
+      "pid_phys_after_mb": 389.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "youtube_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 12,
+      "seq": 12,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/mozilla-firefox/firefox",
+      "final_url": "https://github.com/mozilla-firefox/firefox",
+      "title": "mozilla-firefox/firefox: The official repository of Mozilla's Firefox web browse",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 4344,
+      "dom_nodes": 4344,
+      "images_loaded_before": 18,
+      "images_loaded": 18,
+      "canvases": 0,
+      "scroll_height_after": 6035,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 261.8,
+      "pid_phys_after_mb": 262.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 13,
+      "seq": 13,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.xiaohongshu.com/explore",
+      "final_url": "https://www.xiaohongshu.com/explore",
+      "title": "小红书 - 你的生活兴趣社区",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1189,
+      "dom_nodes": 1122,
+      "images_loaded_before": 49,
+      "images_loaded": 58,
+      "canvases": 0,
+      "scroll_height_after": 5084,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 404.8,
+      "pid_phys_after_mb": 504.8,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "xhs_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 14,
+      "seq": 14,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://leetcode.com/problemset/",
+      "final_url": "https://leetcode.com/problemset/?page=2",
+      "title": "Problems - LeetCode",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 25983,
+      "dom_nodes": 28990,
+      "images_loaded_before": 966,
+      "images_loaded": 966,
+      "canvases": 0,
+      "scroll_height_after": 7275,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 348.8,
+      "pid_phys_after_mb": 545.1,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 15,
+      "seq": 15,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://threejs.org/examples/webgl_animation_keyframes.html",
+      "final_url": "https://threejs.org/examples/webgl_animation_keyframes.html",
+      "title": "three.js webgl - animation - keyframes",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 24,
+      "dom_nodes": 24,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 3,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 162.8,
+      "pid_phys_after_mb": 166.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 16,
+      "seq": 16,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.wired.com/",
+      "final_url": "https://www.wired.com/",
+      "title": "WIRED - The Latest in Technology, Science, Culture and Business | WIRED",
+      "status": "ok_public",
+      "load_done": false,
+      "dom_nodes_before": 2543,
+      "dom_nodes": 2557,
+      "images_loaded_before": 35,
+      "images_loaded": 50,
+      "canvases": 0,
+      "scroll_height_after": 9549,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 328.7,
+      "pid_phys_after_mb": 415.4,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 17,
+      "seq": 17,
+      "category": "galleries_media",
+      "interaction_kind": "infinite_feed",
+      "url": "https://images.nasa.gov/",
+      "final_url": "https://images.nasa.gov/",
+      "title": "NASA Image and Video Library",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 966,
+      "dom_nodes": 966,
+      "images_loaded_before": 204,
+      "images_loaded": 204,
+      "canvases": 0,
+      "scroll_height_after": 6241,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 115.1,
+      "pid_phys_after_mb": 203.4,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 18,
+      "seq": 18,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://en.wikipedia.org/wiki/World_War_II",
+      "final_url": "https://en.wikipedia.org/wiki/World_War_II",
+      "title": "World War II - Wikipedia",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 17399,
+      "dom_nodes": 17399,
+      "images_loaded_before": 18,
+      "images_loaded": 30,
+      "canvases": 0,
+      "scroll_height_after": 49462,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 123.4,
+      "pid_phys_after_mb": 135.9,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 19,
+      "seq": 19,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://drive.google.com/drive/my-drive",
+      "final_url": "https://drive.google.com/drive/my-drive",
+      "title": "<private:drive.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2667,
+      "dom_nodes": 2667,
+      "images_loaded_before": 31,
+      "images_loaded": 31,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 375.7,
+      "pid_phys_after_mb": 377.8,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gdrive_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 20,
+      "seq": 20,
+      "category": "video_streaming",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.bilibili.com/",
+      "final_url": "https://www.bilibili.com/",
+      "title": "哔哩哔哩 (゜-゜)つロ 干杯~-bilibili",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1527,
+      "dom_nodes": 4007,
+      "images_loaded_before": 33,
+      "images_loaded": 79,
+      "canvases": 0,
+      "scroll_height_after": 4372,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 173.5,
+      "pid_phys_after_mb": 232.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "bilibili_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 21,
+      "seq": 21,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/rust-lang/rust/pulls",
+      "final_url": "https://github.com/rust-lang/rust/pulls",
+      "title": "Pull requests · rust-lang/rust",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2517,
+      "dom_nodes": 2517,
+      "images_loaded_before": 23,
+      "images_loaded": 23,
+      "canvases": 0,
+      "scroll_height_after": 2121,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 301.5,
+      "pid_phys_after_mb": 320.6,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 22,
+      "seq": 22,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.reddit.com/",
+      "final_url": "https://www.reddit.com/",
+      "title": "Reddit - The heart of the internet",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 4798,
+      "dom_nodes": 3665,
+      "images_loaded_before": 36,
+      "images_loaded": 31,
+      "canvases": 0,
+      "scroll_height_after": 17228,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 273.5,
+      "pid_phys_after_mb": 341.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "reddit_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 23,
+      "seq": 23,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "wasm_canvas_bi",
+      "url": "https://www.typescriptlang.org/play/",
+      "final_url": "https://www.typescriptlang.org/play/",
+      "title": "TypeScript: TS Playground - An online editor for exploring TypeScript and JavaSc",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1612,
+      "dom_nodes": 1593,
+      "images_loaded_before": 1,
+      "images_loaded": 1,
+      "canvases": 3,
+      "scroll_height_after": 1522,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 257.7,
+      "pid_phys_after_mb": 260.8,
+      "interaction_steps": 7,
+      "interaction_actions": [
+        "canvas_wheel_zoom"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 24,
+      "seq": 24,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://www.windy.com/",
+      "final_url": "https://www.windy.com/?34.051,-118.271,5",
+      "title": "Windy: Wind map & weather forecast",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 512,
+      "dom_nodes": 447,
+      "images_loaded_before": 6,
+      "images_loaded": 1,
+      "canvases": 1,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 145.8,
+      "pid_phys_after_mb": 218.8,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 25,
+      "seq": 25,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.cnn.com/",
+      "final_url": "https://www.cnn.com/",
+      "title": "Breaking News, Latest News and Videos | CNN",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 5529,
+      "dom_nodes": 5660,
+      "images_loaded_before": 20,
+      "images_loaded": 19,
+      "canvases": 0,
+      "scroll_height_after": 21103,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 217.4,
+      "pid_phys_after_mb": 233.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 26,
+      "seq": 26,
+      "category": "galleries_media",
+      "interaction_kind": "infinite_feed",
+      "url": "https://store.steampowered.com/",
+      "final_url": "https://store.steampowered.com/",
+      "title": "Welcome to Steam",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 3112,
+      "dom_nodes": 3195,
+      "images_loaded_before": 153,
+      "images_loaded": 168,
+      "canvases": 0,
+      "scroll_height_after": 4642,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 155.3,
+      "pid_phys_after_mb": 246.6,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 27,
+      "seq": 27,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "pdf_viewer",
+      "url": "https://arxiv.org/pdf/2303.08774",
+      "final_url": "https://arxiv.org/pdf/2303.08774",
+      "title": "2303.08774v6.pdf",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1440,
+      "dom_nodes": 2816,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 10,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 111.5,
+      "pid_phys_after_mb": 319.1,
+      "interaction_steps": 16,
+      "interaction_actions": [
+        "pdf_sweep_16"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 28,
+      "seq": 28,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://chatgpt.com/",
+      "final_url": "https://chatgpt.com/auth/login",
+      "title": "<private:chatgpt.com>",
+      "status": "login_wall",
+      "load_done": true,
+      "dom_nodes_before": 164,
+      "dom_nodes": 164,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 397.0,
+      "pid_phys_after_mb": 398.7,
+      "interaction_steps": 0,
+      "interaction_actions": [],
+      "auth_signals": [],
+      "login_signals": [
+        "auth_path_redirect"
+      ],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 29,
+      "seq": 29,
+      "category": "video_streaming",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.bilibili.com/v/popular/all",
+      "final_url": "https://www.bilibili.com/v/popular/all",
+      "title": "哔哩哔哩热门",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 900,
+      "dom_nodes": 3702,
+      "images_loaded_before": 32,
+      "images_loaded": 132,
+      "canvases": 0,
+      "scroll_height_after": 10244,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 119.1,
+      "pid_phys_after_mb": 204.4,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "bilibili_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 30,
+      "seq": 30,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/",
+      "final_url": "https://github.com/",
+      "title": "GitHub",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1144,
+      "dom_nodes": 1132,
+      "images_loaded_before": 17,
+      "images_loaded": 17,
+      "canvases": 0,
+      "scroll_height_after": 935,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 245.1,
+      "pid_phys_after_mb": 240.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 31,
+      "seq": 31,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.reddit.com/r/programming/",
+      "final_url": "https://www.reddit.com/r/programming/",
+      "title": "programming",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 5290,
+      "dom_nodes": 7767,
+      "images_loaded_before": 46,
+      "images_loaded": 80,
+      "canvases": 0,
+      "scroll_height_after": 14873,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 286.4,
+      "pid_phys_after_mb": 332.0,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "reddit_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 32,
+      "seq": 32,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "wasm_canvas_bi",
+      "url": "https://www.photopea.com/",
+      "final_url": "https://www.photopea.com/",
+      "title": "Photopea | Online Photo Editor",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 391,
+      "dom_nodes": 401,
+      "images_loaded_before": 20,
+      "images_loaded": 20,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 97.9,
+      "pid_phys_after_mb": 138.9,
+      "interaction_steps": 8,
+      "interaction_actions": [
+        "photopea_start_workspace",
+        "canvas_wheel_zoom"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 33,
+      "seq": 33,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://earth.nullschool.net/",
+      "final_url": "https://earth.nullschool.net/",
+      "title": "earth :: a global map of wind, weather, and ocean conditions",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 802,
+      "dom_nodes": 802,
+      "images_loaded_before": 2,
+      "images_loaded": 2,
+      "canvases": 6,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 73.7,
+      "pid_phys_after_mb": 102.7,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 34,
+      "seq": 34,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://finance.yahoo.com/quote/AAPL/",
+      "final_url": "https://finance.yahoo.com/quote/AAPL/",
+      "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 5342,
+      "dom_nodes": 5496,
+      "images_loaded_before": 3,
+      "images_loaded": 20,
+      "canvases": 29,
+      "scroll_height_after": 5646,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 414.5,
+      "pid_phys_after_mb": 433.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 35,
+      "seq": 35,
+      "category": "galleries_media",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://www.apple.com/macbook-pro/",
+      "final_url": "https://www.apple.com/macbook-pro/",
+      "title": "MacBook Pro - Apple",
+      "status": "ok_public",
+      "load_done": false,
+      "dom_nodes_before": 171,
+      "dom_nodes": 1683,
+      "images_loaded_before": 0,
+      "images_loaded": 11,
+      "canvases": 0,
+      "scroll_height_after": 3885,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 28.3,
+      "pid_phys_after_mb": 81.4,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 36,
+      "seq": 36,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://en.wikipedia.org/wiki/List_of_Unicode_characters",
+      "final_url": "https://en.wikipedia.org/wiki/List_of_Unicode_characters",
+      "title": "List of Unicode characters - Wikipedia",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 49059,
+      "dom_nodes": 49059,
+      "images_loaded_before": 6,
+      "images_loaded": 6,
+      "canvases": 0,
+      "scroll_height_after": 136573,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 170.8,
+      "pid_phys_after_mb": 171.7,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 37,
+      "seq": 37,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://docs.google.com/document/u/0/",
+      "final_url": "https://docs.google.com/document/u/0/",
+      "title": "<private:docs.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1408,
+      "dom_nodes": 1409,
+      "images_loaded_before": 65,
+      "images_loaded": 65,
+      "canvases": 0,
+      "scroll_height_after": 1949,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 409.6,
+      "pid_phys_after_mb": 415.4,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gdocs_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 38,
+      "seq": 38,
+      "category": "video_streaming",
+      "interaction_kind": "video_watch",
+      "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+      "final_url": "https://www.youtube.com/watch?v=aircAruvnKk",
+      "title": "(3) But what is a neural network? | Deep learning chapter 1 - YouTube",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 6503,
+      "dom_nodes": 18544,
+      "images_loaded_before": 9,
+      "images_loaded": 77,
+      "canvases": 0,
+      "scroll_height_after": 7843,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 314.9,
+      "pid_phys_after_mb": 476.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "video_comments_scroll"
+      ],
+      "auth_signals": [
+        "youtube_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 39,
+      "seq": 39,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/torvalds/linux/blob/master/kernel/sched/core.c",
+      "final_url": "https://github.com/torvalds/linux/blob/master/kernel/sched/core.c",
+      "title": "linux/kernel/sched/core.c at master · torvalds/linux",
+      "status": "ok_authenticated",
+      "load_done": false,
+      "dom_nodes_before": 11504,
+      "dom_nodes": 12723,
+      "images_loaded_before": 3,
+      "images_loaded": 3,
+      "canvases": 0,
+      "scroll_height_after": 228954,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 505.7,
+      "pid_phys_after_mb": 538.8,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 40,
+      "seq": 40,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.zhihu.com/explore",
+      "final_url": "https://www.zhihu.com/explore",
+      "title": "发现 - 知乎",
+      "status": "ok_public",
+      "load_done": false,
+      "dom_nodes_before": 829,
+      "dom_nodes": 860,
+      "images_loaded_before": 20,
+      "images_loaded": 21,
+      "canvases": 0,
+      "scroll_height_after": 4902,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 236.3,
+      "pid_phys_after_mb": 242.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 41,
+      "seq": 41,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "wasm_canvas_bi",
+      "url": "https://www.desmos.com/calculator",
+      "final_url": "https://www.desmos.com/calculator",
+      "title": "Desmos | Graphing Calculator",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 533,
+      "dom_nodes": 533,
+      "images_loaded_before": 1,
+      "images_loaded": 1,
+      "canvases": 1,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 119.8,
+      "pid_phys_after_mb": 130.4,
+      "interaction_steps": 7,
+      "interaction_actions": [
+        "canvas_wheel_zoom"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 42,
+      "seq": 42,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://www.google.com/maps/@35.6762,139.6503,13z",
+      "final_url": "https://www.google.com/maps/@35.685005,139.6286476,13.25z",
+      "title": "Google Maps",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 723,
+      "dom_nodes": 572,
+      "images_loaded_before": 8,
+      "images_loaded": 10,
+      "canvases": 3,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 635.5,
+      "pid_phys_after_mb": 722.4,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [
+        "google_account"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 43,
+      "seq": 43,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.theverge.com/",
+      "final_url": "https://www.theverge.com/",
+      "title": "The Verge",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 5007,
+      "dom_nodes": 5064,
+      "images_loaded_before": 10,
+      "images_loaded": 44,
+      "canvases": 0,
+      "scroll_height_after": 22423,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 268.0,
+      "pid_phys_after_mb": 321.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 44,
+      "seq": 44,
+      "category": "galleries_media",
+      "interaction_kind": "infinite_feed",
+      "url": "https://unsplash.com/t/nature",
+      "final_url": "https://unsplash.com/t/nature",
+      "title": "Nature | Unsplash",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1388,
+      "dom_nodes": 3327,
+      "images_loaded_before": 19,
+      "images_loaded": 116,
+      "canvases": 0,
+      "scroll_height_after": 10298,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 144.0,
+      "pid_phys_after_mb": 227.8,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 45,
+      "seq": 45,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "pdf_viewer",
+      "url": "https://arxiv.org/pdf/2302.13971",
+      "final_url": "https://arxiv.org/pdf/2302.13971",
+      "title": "2302.13971v1.pdf",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1293,
+      "dom_nodes": 2251,
+      "images_loaded_before": 4,
+      "images_loaded": 25,
+      "canvases": 10,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 113.9,
+      "pid_phys_after_mb": 336.9,
+      "interaction_steps": 16,
+      "interaction_actions": [
+        "pdf_sweep_16"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 46,
+      "seq": 46,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://docs.google.com/spreadsheets/u/0/",
+      "final_url": "https://docs.google.com/spreadsheets/u/0/",
+      "title": "<private:docs.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 889,
+      "dom_nodes": 889,
+      "images_loaded_before": 37,
+      "images_loaded": 37,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 411.4,
+      "pid_phys_after_mb": 405.0,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gdocs_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 47,
+      "seq": 47,
+      "category": "video_streaming",
+      "interaction_kind": "video_watch",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "final_url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "title": "(3) [1hr Talk] Intro to Large Language Models - YouTube",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 6927,
+      "dom_nodes": 15979,
+      "images_loaded_before": 8,
+      "images_loaded": 57,
+      "canvases": 0,
+      "scroll_height_after": 6982,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 264.0,
+      "pid_phys_after_mb": 442.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "video_comments_scroll"
+      ],
+      "auth_signals": [
+        "youtube_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 48,
+      "seq": 48,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/rust-lang/rust",
+      "final_url": "https://github.com/rust-lang/rust",
+      "title": "rust-lang/rust: Empowering everyone to build reliable and efficient software.",
+      "status": "ok_authenticated",
+      "load_done": false,
+      "dom_nodes_before": 2478,
+      "dom_nodes": 2478,
+      "images_loaded_before": 19,
+      "images_loaded": 19,
+      "canvases": 0,
+      "scroll_height_after": 3417,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 296.3,
+      "pid_phys_after_mb": 294.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 49,
+      "seq": 49,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://news.ycombinator.com/",
+      "final_url": "https://news.ycombinator.com/",
+      "title": "Hacker News",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 771,
+      "dom_nodes": 771,
+      "images_loaded_before": 3,
+      "images_loaded": 3,
+      "canvases": 0,
+      "scroll_height_after": 1251,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 31.0,
+      "pid_phys_after_mb": 32.2,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 50,
+      "seq": 50,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "wasm_canvas_bi",
+      "url": "https://excalidraw.com/",
+      "final_url": "https://excalidraw.com/",
+      "title": "Excalidraw Whiteboard",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 351,
+      "dom_nodes": 351,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 2,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 65.0,
+      "pid_phys_after_mb": 87.6,
+      "interaction_steps": 7,
+      "interaction_actions": [
+        "canvas_wheel_zoom"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 51,
+      "seq": 51,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://threejs.org/examples/webgl_materials_car.html",
+      "final_url": "https://threejs.org/examples/webgl_materials_car.html",
+      "title": "three.js webgl - materials - car",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 34,
+      "dom_nodes": 34,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 3,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 89.9,
+      "pid_phys_after_mb": 92.8,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 52,
+      "seq": 52,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.bbc.com/news",
+      "final_url": "https://www.bbc.com/news",
+      "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and aro",
+      "status": "ok_public",
+      "load_done": false,
+      "dom_nodes_before": 1395,
+      "dom_nodes": 1382,
+      "images_loaded_before": 20,
+      "images_loaded": 20,
+      "canvases": 0,
+      "scroll_height_after": 5934,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 123.9,
+      "pid_phys_after_mb": 138.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 53,
+      "seq": 53,
+      "category": "galleries_media",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://www.apple.com/apple-vision-pro/",
+      "final_url": "https://www.apple.com/apple-vision-pro/",
+      "title": "Apple Vision Pro - Apple",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 2767,
+      "dom_nodes": 2739,
+      "images_loaded_before": 70,
+      "images_loaded": 58,
+      "canvases": 0,
+      "scroll_height_after": 31243,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 84.1,
+      "pid_phys_after_mb": 121.0,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 54,
+      "seq": 54,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://arxiv.org/html/2412.19437v1",
+      "final_url": "https://arxiv.org/html/2412.19437v1",
+      "title": "DeepSeek-V3 Technical Report",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 7679,
+      "dom_nodes": 7679,
+      "images_loaded_before": 13,
+      "images_loaded": 13,
+      "canvases": 0,
+      "scroll_height_after": 63559,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 83.0,
+      "pid_phys_after_mb": 88.9,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 55,
+      "seq": 55,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://calendar.google.com/calendar/u/0/r",
+      "final_url": "https://calendar.google.com/calendar/u/0/r",
+      "title": "<private:calendar.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1546,
+      "dom_nodes": 1546,
+      "images_loaded_before": 6,
+      "images_loaded": 6,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 857.7,
+      "pid_phys_after_mb": 859.2,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gcal_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 56,
+      "seq": 56,
+      "category": "video_streaming",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.bilibili.com/v/tech/",
+      "final_url": "https://www.bilibili.com/c/tech/",
+      "title": "科技数码-哔哩哔哩 (゜-゜)つロ 干杯~-bilibili",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 1039,
+      "dom_nodes": 3414,
+      "images_loaded_before": 26,
+      "images_loaded": 101,
+      "canvases": 0,
+      "scroll_height_after": 6151,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 87.8,
+      "pid_phys_after_mb": 127.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "bilibili_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 57,
+      "seq": 57,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/facebook/react",
+      "final_url": "https://github.com/react/react",
+      "title": "react/react: The library for web and native user interfaces.",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2525,
+      "dom_nodes": 2525,
+      "images_loaded_before": 27,
+      "images_loaded": 27,
+      "canvases": 0,
+      "scroll_height_after": 4065,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 443.5,
+      "pid_phys_after_mb": 434.1,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 58,
+      "seq": 58,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://www.reddit.com/r/rust/",
+      "final_url": "https://www.reddit.com/r/rust/",
+      "title": "The Rust Programming Language",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 5400,
+      "dom_nodes": 5051,
+      "images_loaded_before": 43,
+      "images_loaded": 59,
+      "canvases": 0,
+      "scroll_height_after": 10993,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 302.4,
+      "pid_phys_after_mb": 328.4,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "reddit_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 59,
+      "seq": 59,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "infinite_feed",
+      "url": "https://huggingface.co/models",
+      "final_url": "https://huggingface.co/models",
+      "title": "Models – Hugging Face",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 2112,
+      "dom_nodes": 2112,
+      "images_loaded_before": 31,
+      "images_loaded": 31,
+      "canvases": 0,
+      "scroll_height_after": 2760,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 111.6,
+      "pid_phys_after_mb": 112.1,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 60,
+      "seq": 60,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://www.openstreetmap.org/#map=13/37.7749/-122.4194",
+      "final_url": "https://www.openstreetmap.org/",
+      "title": "OpenStreetMap",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 524,
+      "dom_nodes": 529,
+      "images_loaded_before": 29,
+      "images_loaded": 33,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 83.5,
+      "pid_phys_after_mb": 88.1,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 61,
+      "seq": 61,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://finance.yahoo.com/quote/GOOG/",
+      "final_url": "https://finance.yahoo.com/quote/GOOG/",
+      "title": "Alphabet Inc. (GOOG) Stock Price, News, Quote & History - Yahoo Finance",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 5210,
+      "dom_nodes": 5465,
+      "images_loaded_before": 3,
+      "images_loaded": 17,
+      "canvases": 29,
+      "scroll_height_after": 5653,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 331.6,
+      "pid_phys_after_mb": 469.6,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 62,
+      "seq": 62,
+      "category": "galleries_media",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://www.apple.com/iphone/",
+      "final_url": "https://www.apple.com/iphone/",
+      "title": "iPhone - Apple",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 3040,
+      "dom_nodes": 3017,
+      "images_loaded_before": 36,
+      "images_loaded": 36,
+      "canvases": 0,
+      "scroll_height_after": 16628,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 89.9,
+      "pid_phys_after_mb": 124.4,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 63,
+      "seq": 63,
+      "category": "pdf_mega_dom",
+      "interaction_kind": "pdf_viewer",
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "final_url": "https://arxiv.org/pdf/1706.03762",
+      "title": "1706.03762v7.pdf",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1088,
+      "dom_nodes": 2950,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 10,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 226.9,
+      "pid_phys_after_mb": 526.3,
+      "interaction_steps": 16,
+      "interaction_actions": [
+        "pdf_sweep_16"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 64,
+      "seq": 64,
+      "category": "google_workspace_ai",
+      "interaction_kind": "google_workspace",
+      "url": "https://docs.google.com/presentation/u/0/",
+      "final_url": "https://docs.google.com/presentation/u/0/",
+      "title": "<private:docs.google.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 779,
+      "dom_nodes": 779,
+      "images_loaded_before": 36,
+      "images_loaded": 36,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 491.6,
+      "pid_phys_after_mb": 478.3,
+      "interaction_steps": 4,
+      "interaction_actions": [
+        "workspace_readonly_scroll"
+      ],
+      "auth_signals": [
+        "google_account",
+        "gdocs_shell"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 65,
+      "seq": 65,
+      "category": "video_streaming",
+      "interaction_kind": "infinite_feed",
+      "url": "https://vimeo.com/watch",
+      "final_url": "https://vimeo.com/watch",
+      "title": "Watch Free Videos, Films, and Shorts - No Ads",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1843,
+      "dom_nodes": 5383,
+      "images_loaded_before": 57,
+      "images_loaded": 156,
+      "canvases": 0,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 270.4,
+      "pid_phys_after_mb": 481.5,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 66,
+      "seq": 66,
+      "category": "github_dev",
+      "interaction_kind": "github_heavy",
+      "url": "https://github.com/microsoft/vscode",
+      "final_url": "https://github.com/microsoft/vscode",
+      "title": "microsoft/vscode: Visual Studio Code",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2722,
+      "dom_nodes": 2722,
+      "images_loaded_before": 21,
+      "images_loaded": 21,
+      "canvases": 0,
+      "scroll_height_after": 5117,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 374.7,
+      "pid_phys_after_mb": 366.1,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "github_code_scroll"
+      ],
+      "auth_signals": [
+        "github_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 67,
+      "seq": 67,
+      "category": "social_feeds",
+      "interaction_kind": "infinite_feed",
+      "url": "https://x.com/explore",
+      "final_url": "https://x.com/explore",
+      "title": "<private:x.com>",
+      "status": "ok_authenticated",
+      "load_done": true,
+      "dom_nodes_before": 2551,
+      "dom_nodes": 2697,
+      "images_loaded_before": 66,
+      "images_loaded": 34,
+      "canvases": 0,
+      "scroll_height_after": 10267,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 287.4,
+      "pid_phys_after_mb": 449.9,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [
+        "x_authed"
+      ],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 68,
+      "seq": 68,
+      "category": "wasm_bi_dev",
+      "interaction_kind": "mega_dom_gallery",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API",
+      "final_url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API",
+      "title": "WebGL: 2D and 3D graphics for the web - Web APIs | MDN",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 1176,
+      "dom_nodes": 1176,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 0,
+      "scroll_height_after": 19790,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 118.8,
+      "pid_phys_after_mb": 124.4,
+      "interaction_steps": 6,
+      "interaction_actions": [
+        "megadom_gallery_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 69,
+      "seq": 69,
+      "category": "webgl_maps",
+      "interaction_kind": "webgl_maps",
+      "url": "https://threejs.org/examples/webgl_postprocessing_unreal_bloom.html",
+      "final_url": "https://threejs.org/examples/webgl_postprocessing_unreal_bloom.html",
+      "title": "three.js webgl - postprocessing - unreal bloom",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 60,
+      "dom_nodes": 60,
+      "images_loaded_before": 0,
+      "images_loaded": 0,
+      "canvases": 3,
+      "scroll_height_after": 777,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 72.4,
+      "pid_phys_after_mb": 66.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "webgl_zoom_pan"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    },
+    {
+      "idx": 70,
+      "seq": 70,
+      "category": "finance_news",
+      "interaction_kind": "infinite_feed",
+      "url": "https://arstechnica.com/",
+      "final_url": "https://arstechnica.com/",
+      "title": "Ars Technica - Serving the Technologist since 1998. News, reviews, and analysis.",
+      "status": "ok_public",
+      "load_done": true,
+      "dom_nodes_before": 2610,
+      "dom_nodes": 2612,
+      "images_loaded_before": 8,
+      "images_loaded": 37,
+      "canvases": 0,
+      "scroll_height_after": 9790,
+      "perf_heap_mb": null,
+      "pid_phys_before_mb": 140.7,
+      "pid_phys_after_mb": 224.3,
+      "interaction_steps": 5,
+      "interaction_actions": [
+        "infinite_feed_scroll"
+      ],
+      "auth_signals": [],
+      "login_signals": [],
+      "captcha_signals": [],
+      "script_error": ""
+    }
+  ],
+  "verification": {
+    "totalTabs": 71,
+    "crashedTabs": 0,
+    "checks": [
+      {
+        "idx": 1,
+        "uri": "https://gemini.google.com/app",
+        "wakeMs": 24.68,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 7,
+        "uri": "https://finance.yahoo.com/quote/NVDA/",
+        "wakeMs": 18.61,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 13,
+        "uri": "https://www.xiaohongshu.com/explore",
+        "wakeMs": 45.68,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 19,
+        "uri": "https://drive.google.com/drive/my-drive",
+        "wakeMs": 41.85,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 25,
+        "uri": "https://www.cnn.com/",
+        "wakeMs": 19.43,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 32,
+        "uri": "https://www.photopea.com/",
+        "wakeMs": 50.37,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 38,
+        "uri": "https://www.youtube.com/watch?v=aircAruvnKk",
+        "wakeMs": 28.25,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 44,
+        "uri": "https://unsplash.com/t/nature",
+        "wakeMs": 52.47,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 50,
+        "uri": "https://excalidraw.com/",
+        "wakeMs": 21.28,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 56,
+        "uri": "https://www.bilibili.com/c/tech/",
+        "wakeMs": 42.45,
+        "crashed": false,
+        "discarded": false
+      }
+    ]
+  },
+  "crashes": 0
+}

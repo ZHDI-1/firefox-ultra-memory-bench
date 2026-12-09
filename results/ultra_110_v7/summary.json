@@ -1,0 +1,738 @@
+{
+  "label": "ultra_110_v7",
+  "binary": "<workspace>/obj-ultra/dist/Nightly.app/Contents/MacOS/firefox",
+  "tab_count": 110,
+  "scale": 1.0,
+  "setpref": {},
+  "stages": {
+    "startup": {
+      "timestamp": 1796783293.8760278,
+      "process_count": 5,
+      "total_phys_bytes": 288938896,
+      "total_phys_gib": 0.269,
+      "total_rss_bytes": 629440512,
+      "total_rss_gib": 0.586,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 202.25,
+          "rss_mb": 358.94
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 15.89,
+          "rss_mb": 53.58
+        },
+        "tab": {
+          "count": 2,
+          "phys_mb": 41.92,
+          "rss_mb": 147.73
+        },
+        "utility": {
+          "count": 1,
+          "phys_mb": 15.49,
+          "rss_mb": 40.03
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 98965,
+          "type": "parent",
+          "phys_mb": 202.25,
+          "rss_mb": 358.94,
+          "max_phys_mb": 218.49
+        },
+        {
+          "pid": 98973,
+          "type": "tab",
+          "phys_mb": 22.31,
+          "rss_mb": 81.44,
+          "max_phys_mb": 22.31
+        },
+        {
+          "pid": 98979,
+          "type": "tab",
+          "phys_mb": 19.61,
+          "rss_mb": 66.3,
+          "max_phys_mb": 19.61
+        },
+        {
+          "pid": 98974,
+          "type": "rdd",
+          "phys_mb": 15.89,
+          "rss_mb": 53.58,
+          "max_phys_mb": 15.95
+        },
+        {
+          "pid": 98977,
+          "type": "utility",
+          "phys_mb": 15.49,
+          "rss_mb": 40.03,
+          "max_phys_mb": 16.19
+        }
+      ]
+    },
+    "peak_loaded": {
+      "timestamp": 1796783320.096609,
+      "process_count": 20,
+      "total_phys_bytes": 5743322864,
+      "total_phys_gib": 5.349,
+      "total_rss_bytes": 7412678656,
+      "total_rss_gib": 6.904,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 393.55,
+          "rss_mb": 655.12
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 15.78,
+          "rss_mb": 54.28
+        },
+        "tab": {
+          "count": 16,
+          "phys_mb": 5035.83,
+          "rss_mb": 6267.02
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 32.1,
+          "rss_mb": 92.86
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 99022,
+          "type": "tab",
+          "phys_mb": 597.19,
+          "rss_mb": 670.77,
+          "max_phys_mb": 641.35
+        },
+        {
+          "pid": 99025,
+          "type": "tab",
+          "phys_mb": 590.63,
+          "rss_mb": 678.5,
+          "max_phys_mb": 638.46
+        },
+        {
+          "pid": 99019,
+          "type": "tab",
+          "phys_mb": 583.23,
+          "rss_mb": 671.67,
+          "max_phys_mb": 673.37
+        },
+        {
+          "pid": 99021,
+          "type": "tab",
+          "phys_mb": 577.4,
+          "rss_mb": 651.5,
+          "max_phys_mb": 634.46
+        },
+        {
+          "pid": 99024,
+          "type": "tab",
+          "phys_mb": 549.85,
+          "rss_mb": 637.5,
+          "max_phys_mb": 610.12
+        },
+        {
+          "pid": 99026,
+          "type": "tab",
+          "phys_mb": 548.96,
+          "rss_mb": 637.41,
+          "max_phys_mb": 643.71
+        },
+        {
+          "pid": 99020,
+          "type": "tab",
+          "phys_mb": 519.82,
+          "rss_mb": 593.64,
+          "max_phys_mb": 574.26
+        },
+        {
+          "pid": 98973,
+          "type": "tab",
+          "phys_mb": 505.91,
+          "rss_mb": 593.95,
+          "max_phys_mb": 599.65
+        },
+        {
+          "pid": 98965,
+          "type": "parent",
+          "phys_mb": 393.55,
+          "rss_mb": 655.12,
+          "max_phys_mb": 583.18
+        },
+        {
+          "pid": 99015,
+          "type": "tab",
+          "phys_mb": 70.86,
+          "rss_mb": 142.11,
+          "max_phys_mb": 74.16
+        },
+        {
+          "pid": 98979,
+          "type": "tab",
+          "phys_mb": 70.81,
+          "rss_mb": 142.17,
+          "max_phys_mb": 74.16
+        },
+        {
+          "pid": 99016,
+          "type": "tab",
+          "phys_mb": 70.28,
+          "rss_mb": 141.38,
+          "max_phys_mb": 74.06
+        },
+        {
+          "pid": 99013,
+          "type": "tab",
+          "phys_mb": 70.25,
+          "rss_mb": 141.31,
+          "max_phys_mb": 73.8
+        },
+        {
+          "pid": 99018,
+          "type": "tab",
+          "phys_mb": 70.24,
+          "rss_mb": 141.31,
+          "max_phys_mb": 73.83
+        },
+        {
+          "pid": 99010,
+          "type": "tab",
+          "phys_mb": 70.16,
+          "rss_mb": 141.3,
+          "max_phys_mb": 73.97
+        }
+      ],
+      "proc_info_summary": {
+        "child_count": 19
+      },
+      "about_memory": {
+        "reported_processes": 20,
+        "mb": {
+          "explicit_cold_memory": 0.41,
+          "explicit_gfx": 145.82,
+          "explicit_images": 101.36,
+          "explicit_js_non_window": 275.71,
+          "explicit_layout_shared": 162.85,
+          "explicit_media": 4.74,
+          "explicit_window_dom": 120.5,
+          "explicit_window_js": 3391.62,
+          "explicit_window_layout": 107.06,
+          "explicit_window_objects": 3619.44,
+          "heap_allocated": 3210.8,
+          "heap_unclassified": 122.37,
+          "resident": 7054.0,
+          "resident_phys_footprint": 5461.01
+        }
+      }
+    },
+    "settle_l1": {
+      "timestamp": 1796783340.537249,
+      "process_count": 20,
+      "total_phys_bytes": 5366193648,
+      "total_phys_gib": 4.998,
+      "total_rss_bytes": 7089160192,
+      "total_rss_gib": 6.602,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "parent": {
+          "count": 1,
+          "phys_mb": 309.83,
+          "rss_mb": 572.47
+        },
+        "rdd": {
+          "count": 1,
+          "phys_mb": 15.92,
+          "rss_mb": 54.59
+        },
+        "tab": {
+          "count": 16,
+          "phys_mb": 4759.94,
+          "rss_mb": 6040.03
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.91,
+          "rss_mb": 93.66
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 99022,
+          "type": "tab",
+          "phys_mb": 570.02,
+          "rss_mb": 647.61,
+          "max_phys_mb": 650.26
+        },
+        {
+          "pid": 99025,
+          "type": "tab",
+          "phys_mb": 569.6,
+          "rss_mb": 661.31,
+          "max_phys_mb": 644.08
+        },
+        {
+          "pid": 99019,
+          "type": "tab",
+          "phys_mb": 563.97,
+          "rss_mb": 657.83,
+          "max_phys_mb": 673.37
+        },
+        {
+          "pid": 99021,
+          "type": "tab",
+          "phys_mb": 550.57,
+          "rss_mb": 628.62,
+          "max_phys_mb": 634.46
+        },
+        {
+          "pid": 99024,
+          "type": "tab",
+          "phys_mb": 528.47,
+          "rss_mb": 620.28,
+          "max_phys_mb": 610.12
+        },
+        {
+          "pid": 99026,
+          "type": "tab",
+          "phys_mb": 527.15,
+          "rss_mb": 619.83,
+          "max_phys_mb": 643.71
+        },
+        {
+          "pid": 98973,
+          "type": "tab",
+          "phys_mb": 484.74,
+          "rss_mb": 577.17,
+          "max_phys_mb": 599.65
+        },
+        {
+          "pid": 99020,
+          "type": "tab",
+          "phys_mb": 483.01,
+          "rss_mb": 560.94,
+          "max_phys_mb": 576.15
+        },
+        {
+          "pid": 98965,
+          "type": "parent",
+          "phys_mb": 309.83,
+          "rss_mb": 572.47,
+          "max_phys_mb": 583.18
+        },
+        {
+          "pid": 98979,
+          "type": "tab",
+          "phys_mb": 61.08,
+          "rss_mb": 134.28,
+          "max_phys_mb": 92.11
+        },
+        {
+          "pid": 99015,
+          "type": "tab",
+          "phys_mb": 61.05,
+          "rss_mb": 134.16,
+          "max_phys_mb": 92.1
+        },
+        {
+          "pid": 99016,
+          "type": "tab",
+          "phys_mb": 60.13,
+          "rss_mb": 133.06,
+          "max_phys_mb": 91.19
+        },
+        {
+          "pid": 99013,
+          "type": "tab",
+          "phys_mb": 60.11,
+          "rss_mb": 133.03,
+          "max_phys_mb": 90.91
+        },
+        {
+          "pid": 99018,
+          "type": "tab",
+          "phys_mb": 60.05,
+          "rss_mb": 132.98,
+          "max_phys_mb": 91.11
+        },
+        {
+          "pid": 99012,
+          "type": "tab",
+          "phys_mb": 60.02,
+          "rss_mb": 132.98,
+          "max_phys_mb": 91.02
+        }
+      ]
+    },
+    "settle_l2": {
+      "timestamp": 1796783405.6689432,
+      "process_count": 20,
+      "total_phys_bytes": 2254443928,
+      "total_phys_gib": 2.1,
+      "total_rss_bytes": 4097015808,
+      "total_rss_gib": 3.816,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "child": {
+          "count": 1,
+          "phys_mb": 0.0,
+          "rss_mb": 54.59
+        },
+        "parent": {
+          "count": 1,
+          "phys_mb": 312.4,
+          "rss_mb": 574.75
+        },
+        "tab": {
+          "count": 16,
+          "phys_mb": 1805.69,
+          "rss_mb": 3184.45
+        },
+        "utility": {
+          "count": 2,
+          "phys_mb": 31.92,
+          "rss_mb": 93.42
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 98965,
+          "type": "parent",
+          "phys_mb": 312.4,
+          "rss_mb": 574.75,
+          "max_phys_mb": 583.18
+        },
+        {
+          "pid": 99022,
+          "type": "tab",
+          "phys_mb": 243.58,
+          "rss_mb": 335.39,
+          "max_phys_mb": 650.26
+        },
+        {
+          "pid": 99025,
+          "type": "tab",
+          "phys_mb": 240.97,
+          "rss_mb": 344.75,
+          "max_phys_mb": 644.08
+        },
+        {
+          "pid": 99019,
+          "type": "tab",
+          "phys_mb": 203.04,
+          "rss_mb": 309.14,
+          "max_phys_mb": 673.37
+        },
+        {
+          "pid": 99021,
+          "type": "tab",
+          "phys_mb": 195.4,
+          "rss_mb": 287.11,
+          "max_phys_mb": 634.46
+        },
+        {
+          "pid": 99026,
+          "type": "tab",
+          "phys_mb": 187.13,
+          "rss_mb": 291.98,
+          "max_phys_mb": 643.71
+        },
+        {
+          "pid": 99024,
+          "type": "tab",
+          "phys_mb": 173.35,
+          "rss_mb": 273.83,
+          "max_phys_mb": 610.12
+        },
+        {
+          "pid": 99020,
+          "type": "tab",
+          "phys_mb": 161.26,
+          "rss_mb": 252.86,
+          "max_phys_mb": 576.15
+        },
+        {
+          "pid": 98973,
+          "type": "tab",
+          "phys_mb": 140.93,
+          "rss_mb": 245.61,
+          "max_phys_mb": 599.65
+        },
+        {
+          "pid": 98979,
+          "type": "tab",
+          "phys_mb": 32.88,
+          "rss_mb": 106.05,
+          "max_phys_mb": 92.11
+        },
+        {
+          "pid": 99015,
+          "type": "tab",
+          "phys_mb": 32.77,
+          "rss_mb": 105.84,
+          "max_phys_mb": 92.1
+        },
+        {
+          "pid": 99016,
+          "type": "tab",
+          "phys_mb": 32.49,
+          "rss_mb": 105.38,
+          "max_phys_mb": 91.19
+        },
+        {
+          "pid": 99013,
+          "type": "tab",
+          "phys_mb": 32.46,
+          "rss_mb": 105.34,
+          "max_phys_mb": 90.91
+        },
+        {
+          "pid": 99018,
+          "type": "tab",
+          "phys_mb": 32.39,
+          "rss_mb": 105.3,
+          "max_phys_mb": 91.11
+        },
+        {
+          "pid": 99017,
+          "type": "tab",
+          "phys_mb": 32.36,
+          "rss_mb": 105.3,
+          "max_phys_mb": 91.22
+        }
+      ],
+      "about_memory": {
+        "reported_processes": 19,
+        "mb": {
+          "explicit_cold_memory": 82.49,
+          "explicit_gfx": 95.69,
+          "explicit_images": 15.35,
+          "explicit_js_non_window": 460.74,
+          "explicit_layout_shared": 21.28,
+          "explicit_media": 0.18,
+          "explicit_window_dom": 120.05,
+          "explicit_window_js": 1048.59,
+          "explicit_window_layout": 27.32,
+          "explicit_window_objects": 1196.22,
+          "heap_allocated": 3131.54,
+          "heap_unclassified": 1696.23,
+          "resident": 3852.38,
+          "resident_phys_footprint": 2149.71
+        }
+      }
+    },
+    "after_minimize": {
+      "timestamp": 1796783410.339475,
+      "process_count": 18,
+      "total_phys_bytes": 2055933008,
+      "total_phys_gib": 1.915,
+      "total_rss_bytes": 3842981888,
+      "total_rss_gib": 3.579,
+      "total_wired_mb": 0.0,
+      "by_type": {
+        "child": {
+          "count": 1,
+          "phys_mb": 0.0,
+          "rss_mb": 54.59
+        },
+        "parent": {
+          "count": 1,
+          "phys_mb": 267.57,
+          "rss_mb": 530.3
+        },
+        "tab": {
+          "count": 16,
+          "phys_mb": 1693.12,
+          "rss_mb": 3080.06
+        }
+      },
+      "top_processes": [
+        {
+          "pid": 98965,
+          "type": "parent",
+          "phys_mb": 267.57,
+          "rss_mb": 530.3,
+          "max_phys_mb": 583.18
+        },
+        {
+          "pid": 99021,
+          "type": "tab",
+          "phys_mb": 225.15,
+          "rss_mb": 317.02,
+          "max_phys_mb": 634.46
+        },
+        {
+          "pid": 99024,
+          "type": "tab",
+          "phys_mb": 187.68,
+          "rss_mb": 288.88,
+          "max_phys_mb": 610.12
+        },
+        {
+          "pid": 99019,
+          "type": "tab",
+          "phys_mb": 176.16,
+          "rss_mb": 283.02,
+          "max_phys_mb": 673.37
+        },
+        {
+          "pid": 99020,
+          "type": "tab",
+          "phys_mb": 166.04,
+          "rss_mb": 257.62,
+          "max_phys_mb": 576.15
+        },
+        {
+          "pid": 99022,
+          "type": "tab",
+          "phys_mb": 165.36,
+          "rss_mb": 258.72,
+          "max_phys_mb": 650.26
+        },
+        {
+          "pid": 99025,
+          "type": "tab",
+          "phys_mb": 157.1,
+          "rss_mb": 263.77,
+          "max_phys_mb": 644.08
+        },
+        {
+          "pid": 98973,
+          "type": "tab",
+          "phys_mb": 141.49,
+          "rss_mb": 246.89,
+          "max_phys_mb": 599.65
+        },
+        {
+          "pid": 99026,
+          "type": "tab",
+          "phys_mb": 138.71,
+          "rss_mb": 244.28,
+          "max_phys_mb": 643.71
+        },
+        {
+          "pid": 98979,
+          "type": "tab",
+          "phys_mb": 42.22,
+          "rss_mb": 115.42,
+          "max_phys_mb": 92.11
+        },
+        {
+          "pid": 99015,
+          "type": "tab",
+          "phys_mb": 42.2,
+          "rss_mb": 115.39,
+          "max_phys_mb": 92.1
+        },
+        {
+          "pid": 99016,
+          "type": "tab",
+          "phys_mb": 41.91,
+          "rss_mb": 114.92,
+          "max_phys_mb": 91.19
+        },
+        {
+          "pid": 99013,
+          "type": "tab",
+          "phys_mb": 41.88,
+          "rss_mb": 114.88,
+          "max_phys_mb": 90.91
+        },
+        {
+          "pid": 99018,
+          "type": "tab",
+          "phys_mb": 41.83,
+          "rss_mb": 114.84,
+          "max_phys_mb": 91.11
+        },
+        {
+          "pid": 99017,
+          "type": "tab",
+          "phys_mb": 41.81,
+          "rss_mb": 114.83,
+          "max_phys_mb": 91.22
+        }
+      ]
+    }
+  },
+  "verification": {
+    "totalTabs": 111,
+    "crashedTabs": 0,
+    "checks": [
+      {
+        "idx": 1,
+        "title": "SPA App #1",
+        "uri": "http://spa-001.site001.test/app?id=1&scale=1.0",
+        "wakeMs": 8.47,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 10,
+        "title": "SPA App #10",
+        "uri": "http://spa-010.site010.test/app?id=10&scale=1.0",
+        "wakeMs": 17.51,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 28,
+        "title": "Gallery #28",
+        "uri": "http://gallery-028.site028.test/gallery?id=28&scale=1.0",
+        "wakeMs": 18.78,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 48,
+        "title": "Long Document #48",
+        "uri": "http://docs-048.site048.test/doc?id=48&scale=1.0",
+        "wakeMs": 13.69,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 63,
+        "title": "Compute/WASM #63",
+        "uri": "http://compute-063.site063.test/compute?id=63&scale=1.0",
+        "wakeMs": 14.33,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 78,
+        "title": "News Portal #78",
+        "uri": "http://portal-078.site078.test/news?id=78&scale=1.0",
+        "wakeMs": 16.79,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 92,
+        "title": "BFCache Tab #92 Hop 3",
+        "uri": "http://bf-092-h3.bfsite092c.test/bf?id=92&hop=3&scale=1.0",
+        "wakeMs": 16.55,
+        "crashed": false,
+        "discarded": false
+      },
+      {
+        "idx": 102,
+        "title": "Media Tab #102",
+        "uri": "http://media-102.site102.test/media?id=102&scale=1.0",
+        "wakeMs": 14.92,
+        "crashed": false,
+        "discarded": false
+      }
+    ],
+    "bfBackOk": true
+  },
+  "crashes": 0,
+  "load_elapsed_sec": 23.02
+}
